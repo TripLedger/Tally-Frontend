@@ -4,7 +4,7 @@ import { LegalDocument, LegalSection } from "@/components/legal/LegalDocument";
 export const metadata: Metadata = {
   title: "About Tabr",
   description:
-    "What Tabr is, who runs it, and how it uses Monnify to move real money between users.",
+    "What Tabr is, who runs it, the services it provides, and how it moves real money between users.",
 };
 
 export default function AboutPage() {
@@ -13,18 +13,45 @@ export default function AboutPage() {
       <LegalSection title="What Tabr Is">
         <p>
           Tabr is a group expense and payments app built for friends and
-          groups in Nigeria. It helps people split shared costs — meals,
-          trips, rent, recurring bills — track who owes what, and settle
-          balances directly inside the app. A built-in debt simplification
-          engine reduces a group&apos;s tangle of individual debts down to the
-          smallest possible set of payments needed to clear everyone&apos;s
-          balance.
+          groups in Nigeria. It helps people split shared costs, track who
+          owes what, and settle balances directly inside the app, backed by
+          real money movement rather than just a shared spreadsheet.
         </p>
-        <p>
-          Tabr also includes a discovery feature that helps groups find
-          places to go based on location, category, and budget, alongside
-          crowdsourced ratings from the group&apos;s own past outings.
-        </p>
+      </LegalSection>
+
+      <LegalSection title="Our Services">
+        <ul className="list-disc space-y-2 pl-5">
+          <li>
+            <strong>Expense tracking and splitting:</strong> groups log
+            shared costs — meals, trips, rent, recurring bills — and split
+            them by however many ways make sense for that expense.
+          </li>
+          <li>
+            <strong>Debt simplification:</strong> a built-in engine reduces a
+            group&apos;s tangle of individual debts down to the smallest
+            possible set of payments needed to clear everyone&apos;s balance.
+          </li>
+          <li>
+            <strong>Deposits:</strong> each user can fund their Tabr balance
+            by bank transfer into a dedicated virtual account issued in their
+            name.
+          </li>
+          <li>
+            <strong>Withdrawals:</strong> users can withdraw their Tabr
+            balance back out to their own personal bank account on demand.
+          </li>
+          <li>
+            <strong>Settlement:</strong> balances between users are cleared
+            directly inside the app, through Tabr&apos;s own ledger and real
+            payment rails — not just recorded as having happened elsewhere.
+          </li>
+          <li>
+            <strong>Place discovery:</strong> groups can find places to go
+            based on location, category, and budget, alongside crowdsourced
+            ratings and average spend from the group&apos;s own past
+            outings.
+          </li>
+        </ul>
       </LegalSection>
 
       <LegalSection title="The Company">
@@ -64,30 +91,16 @@ export default function AboutPage() {
         </ul>
       </LegalSection>
 
-      <LegalSection title="Our Integration with Monnify">
-        <p>
-          Tabr integrates with Monnify as its licensed Nigerian payment
-          service provider for the parts of the product that touch real NGN
-          bank rails:
-        </p>
-        <ul className="list-disc space-y-1 pl-5">
-          <li>
-            <strong>Deposits:</strong> each user is issued a dedicated
-            Monnify virtual account (NUBAN) for funding their Tabr balance
-            by bank transfer.
-          </li>
-          <li>
-            <strong>Disbursements:</strong> users can withdraw their Tabr
-            balance back out to their own personal bank account via
-            Monnify&apos;s single-transfer disbursement API, one
-            user-initiated transfer at a time.
-          </li>
-        </ul>
+      <LegalSection title="How We Process Payments">
         <p>
           Tabr is not a bank and does not hold a banking or payment service
-          license itself. All real money movement described above is
-          processed by Monnify, a company licensed by the Central Bank of
-          Nigeria for this purpose.
+          license itself. For the parts of the product that touch real NGN
+          bank rails — issuing each user a dedicated virtual account (NUBAN)
+          for deposits, and sending disbursements out to users&apos; personal
+          bank accounts for withdrawals — Tabr integrates with a licensed
+          Nigerian payment service provider, regulated by the Central Bank of
+          Nigeria, which processes that movement of funds on Tabr&apos;s
+          behalf.
         </p>
       </LegalSection>
 
