@@ -290,6 +290,17 @@ export function OnboardingCarousel() {
           >
             Sign in
           </button>
+
+          <a
+            href="/about"
+            className={cn(
+              "mt-1 w-full py-1 text-center text-[13px] font-normal text-white/70",
+              "underline decoration-white/70 underline-offset-[3px]",
+              "active:opacity-75"
+            )}
+          >
+            About Tabr
+          </a>
         </div>
       </div>
     </div>
